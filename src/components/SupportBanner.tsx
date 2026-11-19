@@ -43,7 +43,7 @@ export default function SupportBanner() {
     <section aria-label="Soporte técnico 24/7" className="bg-[#0a1133]">
       <div className="relative w-full aspect-[1902/582]">
         <Image
-          src="/banner-soporte-tecnico.webp"
+          src="/banner-soporte-tecnico-v2.webp"
           alt="Soporte técnico 24/7 de MIC"
           fill
           sizes="100vw"
@@ -51,7 +51,7 @@ export default function SupportBanner() {
         />
 
         {/* Desktop/tablet: buttons overlaid under the "24/7" badge */}
-        <div className="absolute hidden md:flex gap-[1vw] left-[73.5%] bottom-[3.5%] -translate-x-1/2">
+        <div className="absolute hidden md:flex gap-[1vw] left-[70%] bottom-[3.5%] -translate-x-1/2">
           <Buttons size="vw" />
         </div>
       </div>
