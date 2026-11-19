@@ -7,6 +7,7 @@ import Services from '@/components/Services';
 import PackageConfigurator from '@/components/PackageConfigurator';
 import CatalogPreview from '@/components/CatalogPreview';
 import WhatsAppTestimonials from '@/components/WhatsAppTestimonials';
+import SupportBanner from '@/components/SupportBanner';
 import CTAStrip from '@/components/CTAStrip';
 import RPPBanner from '@/components/RPPBanner';
 import Footer from '@/components/Footer';
@@ -31,6 +32,7 @@ export default function HomePage() {
         <PackageConfigurator onCotizar={cotizar.open} />
         <Services />
         <WhatsAppTestimonials />
+        <SupportBanner />
         <CTAStrip />
       </main>
 
