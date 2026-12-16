@@ -566,6 +566,26 @@ export const CHANNEL_DETAILS: Record<string, ChannelDetail> = {
     videoUrls: [yt('https://youtu.be/PVyPNHLpFKI')],
     specs: [{ label: 'Código', value: 'Mirai Music' }],
   },
+  'vibra-cinema': {
+    displayCategory: 'Cine',
+    longDesc: `VIBRA CINEMA – Vive la emoción del cine\n\nVIBRA CINEMA es un canal dedicado a los amantes del séptimo arte, con una variada selección de grandes éxitos de Hollywood, producciones contemporáneas y películas que han conquistado a distintas generaciones.\n\nVIBRA CINEMA, donde cada película es una nueva aventura.`,
+    specs: [{ label: 'Código', value: 'Vibra Cinema' }],
+  },
+  'vibra': {
+    displayCategory: 'Cine Familiar',
+    longDesc: `VIBRA es un canal de cine pensado para disfrutar en familia, con una variada selección de películas animadas, aventuras, comedias y mundos llenos de fantasía. Su programación reúne personajes inolvidables e historias que despiertan la imaginación, transmiten valores y entretienen a grandes y pequeños.`,
+    specs: [{ label: 'Código', value: 'Vibra' }],
+  },
+  'vibra-playback': {
+    displayCategory: 'Cine Clásico',
+    longDesc: `PLAYBACK – Revive la magia del cine\n\nVIBRA PLAYBACK es un canal dedicado a los grandes clásicos del cine y a las películas que marcaron generaciones. Su programación reúne títulos emblemáticos de acción, aventura, comedia, drama y ciencia ficción, invitando al espectador a redescubrir historias inolvidables y revivir la emoción de sus películas favoritas.`,
+    specs: [{ label: 'Código', value: 'Vibra Playback' }],
+  },
+  'vibra-music': {
+    displayCategory: 'Música',
+    longDesc: `VIBRA MUSIC – Siente el ritmo de los grandes éxitos\n\nVIBRA MUSIC es un canal dedicado a la música internacional, con una selección de videoclips de grandes artistas que han marcado generaciones. Su programación reúne éxitos del pop, hip-hop, dance y otros géneros musicales, con reconocidas estrellas como Justin Bieber, Shakira, Jennifer Lopez, Eminem y Black Eyed Peas.`,
+    specs: [{ label: 'Código', value: 'Vibra Music' }],
+  },
   'warzone': {
     displayCategory: 'Cine Bélico',
     longDesc: `Cruza la línea del frente y prepárate para vivir el cine bélico como nunca antes. En WarZone, cada película te transporta al corazón del combate, donde la tensión, la estrategia y el coraje se ponen a prueba en cada decisión. Experimenta la adrenalina de las misiones más peligrosas, la incertidumbre de cada batalla y la fuerza de quienes lucharon por sobrevivir en medio del caos.\n\nCon producciones llenas de acción, drama y emoción, WarZone te invita a sentir la intensidad de cada enfrentamiento y a vivir cada escena como si estuvieras en la primera línea del frente. Porque aquí no solo ves una película… entras en la Zona de Guerra.`,
