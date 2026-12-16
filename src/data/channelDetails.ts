@@ -151,7 +151,7 @@ export const CHANNEL_DETAILS: Record<string, ChannelDetail> = {
   },
   'tv-tropical-cumbia': {
     longDesc: `Tropical Cumbia TV es el canal definitivo para los amantes de la cumbia. Ofrecemos una selección vibrante de los mejores éxitos y conciertos en vivo, junto con programas dedicados a la historia y evolución de este género. ¡Siente el ritmo y celebra la cultura cumbiera con nosotros las 24 horas del día!`,
-    videoUrls: [yt('https://youtu.be/m6smTnO0fjk')],
+    videoUrls: [yt('https://youtu.be/Rn2z_CAuLS4')],
     specs: [{ label: 'Código', value: 'TV Tropical Cumbia' }],
   },
   'tv-libertad': {
@@ -328,7 +328,7 @@ export const CHANNEL_DETAILS: Record<string, ChannelDetail> = {
   },
   'tropical-urban-tv': {
     longDesc: `Urban TV es el canal del género urbano y eventos musicales desde Panamá. Una propuesta dinámica que conecta con las audiencias jóvenes a través de los ritmos más actuales del reggaetón, trap y música urbana.`,
-    videoUrls: [yt('https://www.youtube.com/watch?v=m6smTnO0fjk')],
+    videoUrls: [yt('https://youtu.be/O1_PjlF2Z4A')],
     specs: [
       { label: 'Código', value: 'Tropical Urban TV' },
       { label: 'País de origen', value: 'Panamá' },
