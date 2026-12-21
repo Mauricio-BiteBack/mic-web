@@ -177,8 +177,8 @@ export const CHANNEL_DETAILS: Record<string, ChannelDetail> = {
   },
   'horizons': {
     longDesc: `Donde la historia, la ciencia y la ingeniería se encuentran. Horizons te lleva al corazón de la innovación, el ingenio y la grandeza humana. Sumérgete en documentales que revelan los secretos de megaestructuras colosales, ciudades futuristas, hazañas de la ingeniería moderna y los desafíos que moldean nuestro planeta.\n\nDesde rascacielos imposibles hasta túneles submarinos que conectan continentes, pasando por tecnologías que están cambiando la forma en que vivimos, Horizons es un viaje intelectual y visual por los límites del conocimiento y la civilización.`,
-    videoUrls: [yt('https://youtu.be/XpmELFqe9TQ')],
-    specs: [{ label: 'Código', value: 'VISION PLUS' }],
+    videoUrls: [yt('https://www.youtube.com/watch?v=-NHlqfaPzi0')],
+    specs: [{ label: 'Código', value: 'Horizons' }],
   },
   'mix-music-channel': {
     longDesc: `Un canal de música variada. Disfruta de lo mejor de tus artistas favoritos en una programación que recorre todos los géneros musicales. Desde Latinoamérica para el mundo.`,
@@ -649,5 +649,23 @@ export const CHANNEL_DETAILS: Record<string, ChannelDetail> = {
     longDesc: `Vía Alto Mayo es un canal regional que acerca a sus televidentes la actualidad, la cultura y las tradiciones del Alto Mayo y la región San Martín. Su programación combina noticias locales, reportajes, entrevistas, espacios de opinión y contenido cultural, promoviendo el desarrollo de la comunidad y resaltando la riqueza turística, gastronómica y productiva de la Amazonía peruana.\n\nCon un enfoque cercano y comprometido con la información, Vía Alto Mayo se convierte en una ventana para conocer la realidad de la región, fortalecer la identidad local y mantener informada a la audiencia con contenido de interés para toda la familia.`,
     videoUrls: [yt('https://youtu.be/L1kutapta4w?si=nXmthKCDSQowTwMO')],
     specs: [{ label: 'Código', value: 'Vía Alto Mayo' }],
+  },
+  'vibra-hit-latino': {
+    longDesc: `VIBRA HIT LATINO – La música que nos conecta.\n\nVIBRA HIT LATINO dedicado a los grandes éxitos de la música latina, que reúne clásicos inolvidables y las tendencias musicales del momento.\n\nSu programación combina baladas románticas, pop latino, cumbia y música regional, con reconocidos artistas como Ana Gabriel, Ricardo Arjona, Juan Gabriel, Ricky Martin, Los Ángeles Azules, Grupo Frontera y muchos más.\n\nUna propuesta musical que conecta generaciones, revive recuerdos y celebra la riqueza de nuestros ritmos.`,
+    specs: [{ label: 'Código', value: 'Vibra Hit Latino' }],
+  },
+  'vision-plus': {
+    longDesc: `Visión Plus es un canal misceláneo, entretenimiento, información y educación, promoviendo valores como la verdad, la tolerancia y la justicia social. Su misión es ofrecer contenido accesible y descentralizado que fortalezca la identidad cultural y fomente la participación ciudadana, con transmisiones continuas y compromiso comunitario.`,
+    videoUrls: [yt('https://www.youtube.com/watch?v=XpmELFqe9TQ')],
+    specs: [{ label: 'Código', value: 'Visión Plus' }],
+  },
+  'tropical-electro-tv': {
+    longDesc: `TROPICAL ELECTRO es un canal dedicado a los amantes de la música electrónica, con una variada selección de videoclips y grandes éxitos de géneros como dance, house, techno y EDM. Una propuesta musical llena de energía, ritmos envolventes y sonidos que invitan a disfrutar y bailar.`,
+    videoUrls: [yt('https://www.youtube.com/watch?v=-Q4G1A3b2W0')],
+    specs: [{ label: 'Código', value: 'Tropical Electro TV' }],
+  },
+  'arte-y-sazon': {
+    longDesc: `Aquí la cocina latina se vive en grande. Recorremos los platos más queridos de nuestros países, desde una pollada bien sazonada hasta opciones saludables para todos los días.\n\nNuestros chefs te enseñan paso a paso, con buen humor, historias de cocina y el lado más divertido de la farándula gastronómica. Prende el fuego: aquí todos cocinan.`,
+    specs: [{ label: 'Código', value: 'Arte y Sazón' }],
   },
 };
