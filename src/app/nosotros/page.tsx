@@ -32,13 +32,13 @@ const TEAM = [
     name: 'Nailuj López Izarra',
     role: 'Ejecutiva Comercial',
     bio: 'Amplia experiencia en telecomunicaciones, señales de TV, digitalización y plataformas IPTV y OTT. Propone soluciones concretas a los desafíos comerciales de cada cliente.',
-    img: '/nosotros-Nailuj.png',
+    img: '/nosotros-Nailuj-2.png',
   },
   {
     name: 'Thalia Rodríguez',
     role: 'Ejecutiva Comercial',
     bio: 'Especialista en investigación de mercado y captación de clientes. Experta en digitalización, plataformas IPTV y OTT con enfoque en soluciones a medida para cada operador.',
-    img: '/nosotros-Thalia.png',
+    img: '/nosotros-Thalia-2.png',
   },
   {
     name: 'Johanna Gutiérrez',
