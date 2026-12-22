@@ -56,7 +56,7 @@ const TEAM = [
     name: 'Jhonatan Ocampo',
     role: 'Jefe de NOC',
     bio: 'Impulsa la innovación tecnológica y la excelencia operativa de la compañía mediante una gestión estratégica y orientada a resultados. Su liderazgo y compromiso con la mejora continua permiten optimizar procesos, fortalecer la infraestructura y garantizar soluciones confiables, eficientes y de alta calidad para operadores de TV paga, IPTV y plataformas OTT en toda Latinoamérica.',
-    img: '/nosotros-Jhonattan-2.png',
+    img: '/nosotros-Jhonatan-3.png',
   },
   {
     name: 'Carlos Villavicencio',
