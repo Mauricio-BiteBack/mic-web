@@ -56,11 +56,11 @@ const TEAM = [
     name: 'Jhonattan Ocampo',
     role: 'Jefe de NOC',
     bio: 'Impulsa la innovación tecnológica y la excelencia operativa de la compañía mediante una gestión estratégica y orientada a resultados. Su liderazgo y compromiso con la mejora continua permiten optimizar procesos, fortalecer la infraestructura y garantizar soluciones confiables, eficientes y de alta calidad para operadores de TV paga, IPTV y plataformas OTT en toda Latinoamérica.',
-    img: '/nosotros-Jhonattan.png',
+    img: '/nosotros-Jhonattan-2.png',
   },
   {
     name: 'Carlos Villavicencio',
-    role: 'Ingeniero en Operaciones',
+    role: 'Asistente de NOC',
     bio: 'Brinda asistencia técnica y seguimiento personalizado a cada cliente. Encargado de atender incidencias, realizar validaciones técnicas y acompañar a nuestros clientes durante la recepción y operación de las señales, ofreciendo un soporte cercano, eficiente y adaptado a las necesidades de cada operación.',
     img: '/nosotros-Carlos.webp',
   },
