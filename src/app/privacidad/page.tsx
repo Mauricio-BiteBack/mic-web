@@ -29,7 +29,7 @@ const COOKIE_TYPES = [
 const SECTIONS = [
   {
     title: 'Responsable del tratamiento',
-    body: `Manager International Channels S.A.C. (en adelante, "MIC"), con domicilio en Calle German Schreiber Nro. 210, Urb. Santa Ana, San Isidro, Lima, Perú, es el responsable del tratamiento de los datos personales recogidos a través del sitio web mic.pe.\n\nPuedes contactarnos en: info@mic.pe o al +51 991 688 980.`,
+    body: `Manager International Channels S.A.C. (en adelante, "MIC"), con domicilio en Calle German Schreiber Nro. 210, Urb. Santa Ana, San Isidro, Lima, Perú, es el responsable del tratamiento de los datos personales recogidos a través del sitio web mic.pe.\n\nPuedes contactarnos en: info@mic.pe o al +51 962 712 882.`,
   },
   {
     title: 'Datos que recopilamos',

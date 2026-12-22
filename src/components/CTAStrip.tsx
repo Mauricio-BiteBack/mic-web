@@ -29,7 +29,7 @@ export default function CTAStrip() {
               Armar mi paquete
             </a>
             <a
-              href={`https://wa.me/51991688980?text=${encodeURIComponent('Hola, me interesa agendar una llamada con un especialista de MIC.')}`}
+              href="https://wa.me/qr/CLISTH4HUYVDD1"
               target="_blank"
               rel="noopener noreferrer"
               className="inline-flex items-center gap-2 px-6 py-3.5 bg-white/10 border border-white/20 text-white text-[15px] font-semibold rounded-[12px] hover:bg-white/18 transition-all duration-200 cursor-pointer"

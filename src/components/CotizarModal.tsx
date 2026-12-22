@@ -36,10 +36,6 @@ export default function CotizarModal({ channels, onClose }: CotizarModalProps) {
     else setError(true);
   }
 
-  const waMessage = channels.length > 0
-    ? `Hola, quiero cotizar: ${channels.map(c => c.name).join(', ')}.`
-    : 'Hola, me interesa conocer el catálogo de MIC.';
-
   return (
     <AnimatePresence>
       <motion.div
@@ -160,7 +156,7 @@ export default function CotizarModal({ channels, onClose }: CotizarModalProps) {
                 </div>
 
                 <a
-                  href={`https://wa.me/51991688980?text=${encodeURIComponent(waMessage)}`}
+                  href="https://wa.me/qr/CLISTH4HUYVDD1"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="flex items-center justify-center gap-2 py-3 border border-gray-200 rounded-[12px] text-[14px] font-semibold text-[#0a1133] hover:bg-gray-50 transition-colors cursor-pointer"

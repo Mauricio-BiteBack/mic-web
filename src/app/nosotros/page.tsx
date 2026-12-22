@@ -54,7 +54,7 @@ const TEAM = [
   },
   {
     name: 'Jhonattan Ocampo',
-    role: 'Jefe de Operaciones Técnicas',
+    role: 'Jefe de NOC',
     bio: 'Impulsa la innovación tecnológica y la excelencia operativa de la compañía mediante una gestión estratégica y orientada a resultados. Su liderazgo y compromiso con la mejora continua permiten optimizar procesos, fortalecer la infraestructura y garantizar soluciones confiables, eficientes y de alta calidad para operadores de TV paga, IPTV y plataformas OTT en toda Latinoamérica.',
     img: '/nosotros-Jhonattan.png',
   },
@@ -265,7 +265,7 @@ export default function NosotrosPage() {
               Armar mi paquete
             </a>
             <a
-              href="https://wa.me/51991688980?text=Hola%2C%20me%20interesa%20conocer%20el%20cat%C3%A1logo%20de%20MIC."
+              href="https://wa.me/qr/CLISTH4HUYVDD1"
               target="_blank"
               rel="noopener noreferrer"
               className="inline-flex items-center gap-2 px-7 py-4 bg-white/10 border border-white/20 text-white text-[15px] font-semibold rounded-[12px] hover:bg-white/18 transition-all cursor-pointer"

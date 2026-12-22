@@ -1,21 +1,11 @@
 'use client';
 
-import { useState, useMemo } from 'react';
-import { useCart } from './CartContext';
+import { useState } from 'react';
 
 export default function WhatsAppFloat() {
-  const cart = useCart();
   const [open, setOpen] = useState(true);
 
-  const message = useMemo(() => {
-    if (cart.channels.length > 0) {
-      const names = cart.channels.map(c => c.name).join(', ');
-      return `Hola, me interesa cotizar ${names} para mi operador.`;
-    }
-    return 'Hola, me interesa conocer el catálogo de MIC para mi operador.';
-  }, [cart.channels]);
-
-  const link = `https://wa.me/51991688980?text=${encodeURIComponent(message)}`;
+  const link = 'https://wa.me/qr/CLISTH4HUYVDD1';
 
   return (
     <div className="fixed bottom-6 right-6 z-40 flex flex-col items-end gap-3">
@@ -32,9 +22,7 @@ export default function WhatsAppFloat() {
             Conversemos por WhatsApp
           </strong>
           <span className="text-[12.5px] text-[#6a7196] leading-relaxed block mb-3">
-            {cart.channels.length > 0
-              ? `Mensaje pre-armado con tus ${cart.count} canal${cart.count > 1 ? 'es' : ''} seleccionado${cart.count > 1 ? 's' : ''}.`
-              : 'Respondemos en menos de 30 min en horario laboral.'}
+            Respondemos en menos de 30 min en horario laboral.
           </span>
           <a
             href={link}

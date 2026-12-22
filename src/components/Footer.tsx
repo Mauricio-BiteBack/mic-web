@@ -88,7 +88,7 @@ export default function Footer() {
             <h5 className="text-[13px] font-semibold uppercase tracking-[0.12em] text-white/50 mb-4">Contacto</h5>
             <ul className="flex flex-col gap-2.5 text-[14.5px] text-white/70">
               <li>
-                <a href="tel:+51991688980" className="hover:text-white transition-colors cursor-pointer">+51 991 688 980</a>
+                <a href="tel:+51962712882" className="hover:text-white transition-colors cursor-pointer">+51 962 712 882</a>
               </li>
               <li>
                 <a href="mailto:info@mic.pe" className="hover:text-white transition-colors cursor-pointer">info@mic.pe</a>

@@ -172,7 +172,7 @@ export default function ChannelPage() {
                 )}
               </button>
               <a
-                href={`https://wa.me/51991688980?text=Hola%2C%20quiero%20información%20sobre%20el%20canal%20${encodeURIComponent(channel.name)}.`}
+                href="https://wa.me/qr/CLISTH4HUYVDD1"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="flex items-center gap-2 px-6 py-3.5 rounded-[12px] text-[15px] font-semibold border border-gray-200 text-[#0a1133] hover:border-[#193595] hover:text-[#193595] transition-all duration-200 cursor-pointer"

@@ -122,7 +122,7 @@ export default function ContactoPage() {
 
             {/* Phone */}
             <a
-              href="tel:+51991688980"
+              href="tel:+51962712882"
               className="flex items-center gap-4 bg-white rounded-[14px] border border-gray-200 p-4 hover:border-[#193595] transition-colors cursor-pointer group"
             >
               <div className="w-10 h-10 rounded-[10px] bg-[#193595]/8 text-[#193595] grid place-items-center flex-shrink-0">
@@ -132,7 +132,7 @@ export default function ContactoPage() {
               </div>
               <div>
                 <span className="text-[11px] font-semibold uppercase tracking-wider text-[#6a7196] block mb-0.5">Teléfono</span>
-                <span className="text-[15px] font-semibold text-[#0a1133] group-hover:text-[#193595] transition-colors">+51 991 688 980</span>
+                <span className="text-[15px] font-semibold text-[#0a1133] group-hover:text-[#193595] transition-colors">+51 962 712 882</span>
               </div>
             </a>
 
@@ -154,7 +154,7 @@ export default function ContactoPage() {
 
             {/* WhatsApp CTA */}
             <a
-              href="https://wa.me/51991688980?text=Hola%2C+me+interesa+conocer+el+cat%C3%A1logo+de+MIC."
+              href="https://wa.me/qr/CLISTH4HUYVDD1"
               target="_blank"
               rel="noopener noreferrer"
               className="flex items-center gap-3 bg-[#25d366] text-white rounded-[14px] p-4 font-semibold text-[15px] hover:bg-[#20ba5a] transition-colors cursor-pointer"

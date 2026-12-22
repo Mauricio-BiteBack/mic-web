@@ -46,7 +46,7 @@ const SECTIONS = [
   },
   {
     title: 'Contacto',
-    body: `Para cualquier consulta relacionada con estas Condiciones de Uso, el Usuario puede comunicarse con MIC a través de:\n\nCorreo electrónico: info@mic.pe\nTeléfono / WhatsApp: +51 991 688 980\nDirección: Calle German Schreiber Nro. 210, Urb. Santa Ana, San Isidro, Lima, Perú`,
+    body: `Para cualquier consulta relacionada con estas Condiciones de Uso, el Usuario puede comunicarse con MIC a través de:\n\nCorreo electrónico: info@mic.pe\nTeléfono / WhatsApp: +51 962 712 882\nDirección: Calle German Schreiber Nro. 210, Urb. Santa Ana, San Isidro, Lima, Perú`,
   },
 ];
 
