@@ -53,7 +53,7 @@ const TEAM = [
     img: '/nosotros-Frei.png',
   },
   {
-    name: 'Jhonattan Ocampo',
+    name: 'Jhonatan Ocampo',
     role: 'Jefe de NOC',
     bio: 'Impulsa la innovación tecnológica y la excelencia operativa de la compañía mediante una gestión estratégica y orientada a resultados. Su liderazgo y compromiso con la mejora continua permiten optimizar procesos, fortalecer la infraestructura y garantizar soluciones confiables, eficientes y de alta calidad para operadores de TV paga, IPTV y plataformas OTT en toda Latinoamérica.',
     img: '/nosotros-Jhonattan-2.png',
@@ -218,7 +218,7 @@ export default function NosotrosPage() {
                 className="bg-white rounded-[20px] border border-gray-200 overflow-hidden shadow-sm hover:shadow-md hover:-translate-y-0.5 transition-all duration-200"
               >
                 {/* Photo */}
-                <div className="relative aspect-[4/3] overflow-hidden bg-[#f6f7fb]">
+                <div className="relative aspect-square overflow-hidden bg-[#f6f7fb]">
                   <Image
                     src={member.img}
                     alt={member.name}
