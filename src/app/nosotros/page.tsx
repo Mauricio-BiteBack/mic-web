@@ -38,7 +38,7 @@ const TEAM = [
     name: 'Thalia Rodríguez',
     role: 'Ejecutiva Comercial',
     bio: 'Especialista en investigación de mercado y captación de clientes. Experta en digitalización, plataformas IPTV y OTT con enfoque en soluciones a medida para cada operador.',
-    img: '/nosotros-Thalia-2.png',
+    img: '/nosotros-Thalia-3.png',
   },
   {
     name: 'Johanna Gutiérrez',
