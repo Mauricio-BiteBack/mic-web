@@ -23,7 +23,7 @@ export const ARTESAZON_WHATSAPP_URL = `https://wa.me/${ARTESAZON_WHATSAPP_NUMBER
 )}`;
 
 /** Correo que recibe el aviso de cada postulación. */
-export const ARTESAZON_NOTIFY_EMAIL = 'info@mic.pe';
+export const ARTESAZON_NOTIFY_EMAIL = 'sales@mic.pe';
 
 /** Máximo de caracteres de la propuesta. */
 export const ARTESAZON_PROPOSAL_MAX = 600;

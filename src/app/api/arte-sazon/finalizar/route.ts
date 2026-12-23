@@ -13,7 +13,7 @@ interface FinalPayload {
 }
 
 // Comprueba en Drive que todos los videos llegaron completos.
-// Recién entonces marca la postulación como "Nueva" y avisa a info@mic.pe.
+// Recién entonces marca la postulación como "Nueva" y avisa a sales@mic.pe.
 // Si se llama dos veces, no duplica nada.
 
 export async function POST(req: Request) {
