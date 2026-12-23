@@ -25,6 +25,52 @@ export const ARTESAZON_WHATSAPP_URL = `https://wa.me/${ARTESAZON_WHATSAPP_NUMBER
 /** Correo que recibe el aviso de cada postulación. */
 export const ARTESAZON_NOTIFY_EMAIL = 'info@mic.pe';
 
+/** Máximo de caracteres de la propuesta. */
+export const ARTESAZON_PROPOSAL_MAX = 600;
+
+export const ARTESAZON_COUNTRIES = [
+  'Argentina',
+  'Bolivia',
+  'Brasil',
+  'Chile',
+  'Colombia',
+  'Costa Rica',
+  'Cuba',
+  'Ecuador',
+  'El Salvador',
+  'España',
+  'Estados Unidos',
+  'Guatemala',
+  'Honduras',
+  'México',
+  'Nicaragua',
+  'Panamá',
+  'Paraguay',
+  'Perú',
+  'Puerto Rico',
+  'República Dominicana',
+  'Uruguay',
+  'Venezuela',
+  'Otro',
+] as const;
+
+export const ARTESAZON_PROFILES = ['Chef', 'Cocinero o cocinera', 'Influencer', 'Creador de contenido'] as const;
+
+export const ARTESAZON_CONTENT_TYPES = [
+  'Recetas',
+  'Pastelería',
+  'Entrevistas',
+  'Entretenimiento gastronómico',
+  'Otro',
+] as const;
+
+export const ARTESAZON_SOCIALS = [
+  { key: 'instagram', label: 'Instagram' },
+  { key: 'tiktok', label: 'TikTok' },
+  { key: 'facebook', label: 'Facebook' },
+  { key: 'youtube', label: 'YouTube' },
+] as const;
+
 /** Devuelve el tipo de video según la extensión, o null si no es MP4 ni MOV. */
 export function videoMimeFromName(name: string): string | null {
   const lower = name.toLowerCase();

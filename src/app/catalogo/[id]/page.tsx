@@ -7,6 +7,7 @@ import PageShell from '@/components/PageShell';
 import { useCart } from '@/components/CartContext';
 import { CHANNELS } from '@/data/channels';
 import { CHANNEL_DETAILS } from '@/data/channelDetails';
+import ConvocatoriaBanner from '@/components/arte-sazon/ConvocatoriaBanner';
 
 function RecommendedCard({ ch }: { ch: (typeof CHANNELS)[0] }) {
   return (
@@ -205,6 +206,9 @@ export default function ChannelPage() {
                 </div>
               </div>
             )}
+
+            {/* Convocatoria para creadores (solo en canales con `convocatoria`) */}
+            {channel.convocatoria && <ConvocatoriaBanner data={channel.convocatoria} />}
           </motion.div>
         </div>
 

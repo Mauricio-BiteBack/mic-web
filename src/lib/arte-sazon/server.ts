@@ -1,5 +1,5 @@
 import 'server-only';
-import { createHmac, timingSafeEqual } from 'node:crypto';
+import { createHash, createHmac, timingSafeEqual } from 'node:crypto';
 
 // Utilidades de servidor de la convocatoria: dominios permitidos y códigos firmados.
 
@@ -48,6 +48,45 @@ export function verifyPayload<T extends { exp: number }>(token: unknown): T | nu
     return data.exp > Date.now() ? data : null;
   } catch {
     return null;
+  }
+}
+
+/** IP del visitante según los encabezados de Vercel. */
+export function clientIp(req: Request): string {
+  return (
+    req.headers.get('x-forwarded-for')?.split(',')[0].trim() ||
+    req.headers.get('x-real-ip') ||
+    'desconocida'
+  );
+}
+
+/** IP cifrada (no reversible) para limitar envíos sin guardar la IP real. */
+export function hashIp(ip: string): string {
+  return createHash('sha256').update(`${secret()}|${ip}`).digest('hex').slice(0, 24);
+}
+
+/**
+ * Verifica Cloudflare Turnstile. Es obligatorio en producción.
+ * En vista previa, si aún no está configurado, se omite (y queda en el registro).
+ */
+export async function verifyTurnstile(token: unknown, ip: string): Promise<boolean> {
+  const secretKey = process.env.TURNSTILE_SECRET_KEY;
+  if (!secretKey) {
+    if (process.env.VERCEL_ENV === 'production') return false;
+    console.warn('[arte-sazon] TURNSTILE_SECRET_KEY no configurada: verificación omitida fuera de producción');
+    return true;
+  }
+  if (typeof token !== 'string' || !token || token.length > 4000) return false;
+  try {
+    const res = await fetch('https://challenges.cloudflare.com/turnstile/v0/siteverify', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/x-www-form-urlencoded' },
+      body: new URLSearchParams({ secret: secretKey, response: token, remoteip: ip }),
+    });
+    const data = (await res.json()) as { success?: boolean };
+    return data.success === true;
+  } catch {
+    return false;
   }
 }
 

@@ -36,6 +36,15 @@ export interface Channel {
   desc: string;
   featured?: boolean;
   imageUrl?: string;
+  /** Convocatoria para creadores: muestra la franja "Envío de contenido" en la página del canal. */
+  convocatoria?: {
+    titulo: string;
+    texto: string;
+    boton: string;
+    href: string;
+    imagen: string;
+    imagenAlt: string;
+  };
 }
 
 export const CHANNELS: Channel[] = [
@@ -1325,6 +1334,14 @@ export const CHANNELS: Channel[] = [
     desc: 'La cocina latina en grande: platos tradicionales y saludables, paso a paso y con buen humor.',
     featured: true,
     imageUrl: '/Arte y Sazon.jpeg',
+    convocatoria: {
+      titulo: '¿Cocinas y creas contenido?',
+      texto: 'Lleva tus recetas a la TV.',
+      boton: 'Envío de contenido',
+      href: '/arteysazon/postula',
+      imagen: '/images/arte-sazon/lomo-saltado.jpg',
+      imagenAlt: 'Lomo saltado con arroz',
+    },
   },
 ];
 
